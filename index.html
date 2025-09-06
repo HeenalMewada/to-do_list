@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <style>
+        #container {
+            text-align: center;
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 25px;
+            color: rebeccapurple;
+            text-align: center;
+
+
+        }
+
+        #container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+        #container input[type=text] {
+            padding: 10px 15px;
+            width: 300px;
+            border: 2px solid rgb(165, 165, 212);
+            border-radius: 10px;
+
+        }
+
+        #container button {
+            height: 35px;
+            width: 85px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            background-color: rgb(171, 205, 209);
+
+        }
+
+        #table {
+            margin: auto;
+            margin-top: 100px;
+            border: 1px solid rgb(116, 115, 115);
+            width: 800px;
+            height: 250px;
+            border-radius: 15px;
+            border-spacing: 10px;
+            box-shadow: 1px 2px gray;
+
+        }
+
+
+
+        #table th {
+            border: 1px solid transparent;
+            text-align: center;
+            padding: 10px;
+            background-color: rgb(219, 219, 252);
+            border-radius: 10px;
+            font-size: 20px;
+
+
+        }
+
+        #table td {
+            border: 1px solid black;
+            text-align: center;
+            font-size: 20px;
+            background-color: rgb(255, 248, 241);
+            border-radius: 10px;
+        }
+
+
+        /* buttons */
+        .complete-btn {
+            background-color: rgb(145, 211, 145);
+            height: 30px;
+            width: 80px;
+            border-radius: 5px;
+            border: 1px solid transparent;
+        }
+
+        .delete-btn {
+            background-color: rgb(230, 165, 165);
+            height: 30px;
+            width: 70px;
+            margin-left: 10px;
+            border-radius: 5px;
+            border: 1px solid transparent;
+        }
+
+        #clearallBtn {
+            background-color: rgb(176, 175, 245);
+            height: 50px;
+            width: 200px;
+            margin-left: 550px;
+            margin-top: 15px;
+            border-radius: 15px;
+            font-size: 25px;
+            border: 1px solid transparent;
+        }
+
+        .completed {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        button:hover {
+            opacity: 0.8;
+            cursor: pointer;
+        }
+
+        .complete-btn:hover {
+            background-color: #8fd98f;
+        }
+
+        .delete-btn:hover {
+            background-color: #e6a6a6;
+        }
+
+        #clearallBtn:hover {
+            background-color: #b0aefc;
+        }
+
+        @media screen and (max-width: 768px) {
+
+            /* Stack input and buttons vertically */
+            #container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            #container input[type=text] {
+                width: 80%;
+                font-size: 14px;
+            }
+
+            #container button {
+                width: 80%;
+                font-size: 14px;
+            }
+
+            #clearallBtn {
+                width: 80%;
+                margin-top: 5px;
+                margin-left: 30px;
+            }
+
+            /* Adjust table font size for small screens */
+            #table th,
+            #table td {
+                font-size: 14px;
+                padding: 8px;
+            }
+
+            #table {
+                width: 100%;
+            }
+
+            /* Reduce header font size */
+            h1 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <h1>My To-Do List <img src="./images/to-do-list.png" alt="To-DO List"></h1>
+    <div id="container">
+
+        <input type="text" name="task_input" id="task_input" placeholder="Enter your new task.....">
+        <button id="addTask">Add Task</button>
+
+
+
+    </div>
+    <div id="error" style="color: red; font-weight: bold; font-size: 14px; margin-top: 5px; height: 20px; display: flex; justify-content: center;"></div>
+</div>
+
+    <table id="table">
+        <thead>
+            <tr>
+                <th>Sr No.</th>
+                <th>Your Task</th>
+                <th>Actions</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+
+        </tbody>
+    </table>
+    <button id="clearallBtn">Clear All</div>
+        <script src="./JS/script.js"></script>
+</body>
+
+</html>
